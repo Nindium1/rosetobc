@@ -130,11 +130,11 @@ export default function RosetoBookClub() {
               { title: "I Know Why the Caged Bird Sings", author: "Maya Angelou", img: "/book7.jpg" }
             ].map((book, i) => (
               <div key={i} className="group">
-                <div className="aspect-[3/4] rounded-xl overflow-hidden bg-slate-100 mb-4 shadow-sm group-hover:shadow-md transition-all">
+                <div className="aspect-[3/4] rounded-xl overflow-hidden bg-slate-100 mb-2 shadow-sm group-hover:shadow-md transition-all max-w-[160px] mx-auto">
                   <img src={book.img} alt={book.title} className="w-full h-full object-cover" />
                 </div>
-                <h4 className="font-bold text-slate-900 leading-tight">{book.title}</h4>
-                <p className="text-sm text-slate-500">{book.author}</p>
+                <h4 className="font-bold text-slate-900 leading-tight text-sm text-center">{book.title}</h4>
+                <p className="text-xs text-slate-500 text-center">{book.author}</p>
               </div>
             ))}
           </div>
