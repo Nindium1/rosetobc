@@ -119,7 +119,7 @@ export default function RosetoBookClub() {
             <h2 className="font-serif text-4xl font-bold text-blue-900 mb-4">Books we've read</h2>
             <p className="text-slate-600 font-medium italic">"From literary fiction to self-help, autobiographies to African literature – we explore all kinds of stories"</p>
           </div>
-          <div className="grid grid-cols-2 md:grid-cols-7 gap-6">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
             {[
               { title: "Outliers", author: "Malcolm Gladwell", img: "/book1.jpg" },
               { title: "Petals of Blood", author: "Ngũgĩ wa Thiong'o", img: "/book2.jpg" },
