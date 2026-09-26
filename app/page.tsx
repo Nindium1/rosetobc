@@ -119,13 +119,15 @@ export default function RosetoBookClub() {
             <h2 className="font-serif text-4xl font-bold text-blue-900 mb-4">Books we've read</h2>
             <p className="text-slate-600 font-medium italic">"From literary fiction to self-help, autobiographies to African literature – we explore all kinds of stories"</p>
           </div>
-          <div className="grid grid-cols-2 md:grid-cols-5 gap-6">
+          <div className="grid grid-cols-2 md:grid-cols-7 gap-6">
             {[
               { title: "Outliers", author: "Malcolm Gladwell", img: "/book1.jpg" },
               { title: "Petals of Blood", author: "Ngũgĩ wa Thiong'o", img: "/book2.jpg" },
               { title: "Can't Hurt Me", author: "David Goggins", img: "/book3.jpg" },
               { title: "The Vegetarian", author: "Han Kang", img: "/book4.jpg" },
-              { title: "Mindset", author: "Carol Dweck", img: "/book5.jpg" }
+              { title: "Mindset", author: "Carol Dweck", img: "/book5.jpg" },
+              { title: "The Secret Lives of Baba Segi's Wives", author: "Lola Shoneyin", img: "/book6.jpg" },
+              { title: "I Know Why the Caged Bird Sings", author: "Maya Angelou", img: "/book7.jpg" }
             ].map((book, i) => (
               <div key={i} className="group">
                 <div className="aspect-[3/4] rounded-xl overflow-hidden bg-slate-100 mb-4 shadow-sm group-hover:shadow-md transition-all">
@@ -147,9 +149,7 @@ export default function RosetoBookClub() {
             <p className="text-slate-500 text-sm italic">Scroll or swipe to see more reviews →</p>
           </div>
 
-          {/* The Slider Container */}
           <div className="flex overflow-x-auto gap-6 pb-8 snap-x snap-mandatory scrollbar-hide" style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}>
-            
             {[
               { 
                 book: "Outliers", 
@@ -188,7 +188,6 @@ export default function RosetoBookClub() {
                 </div>
               </div>
             ))}
-
           </div>
         </div>
       </section>
