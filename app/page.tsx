@@ -198,7 +198,7 @@ export default function RosetoBookClub() {
         <div className="max-w-xl mx-auto">
           <div className="bg-slate-50 p-8 md:p-12 rounded-3xl border border-blue-50 shadow-inner">
             <h2 className="text-3xl font-serif font-bold text-blue-900 text-center mb-2">Join Roseto</h2>
-            <p className="text-center text-slate-600 mb-8">Apply for membership for our 2025 season</p>
+            <p className="text-center text-slate-600 mb-8">Apply for membership for our 2027 season for an annual membership fee of KES 1000</p>
             <form 
               action="https://formspree.io/f/xkowpenq" 
               method="POST" 
