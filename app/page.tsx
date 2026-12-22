@@ -127,7 +127,8 @@ export default function RosetoBookClub() {
               { title: "The Vegetarian", author: "Han Kang", img: "/book4.jpg" },
               { title: "Mindset", author: "Carol Dweck", img: "/book5.jpg" },
               { title: "The Secret Lives of Baba Segi's Wives", author: "Lola Shoneyin", img: "/book6.jpg" },
-              { title: "I Know Why the Caged Bird Sings", author: "Maya Angelou", img: "/book7.jpg" }
+              { title: "I Know Why the Caged Bird Sings", author: "Maya Angelou", img: "/book7.jpg" },
+      { title: "While Justice Sleeps", author: "Stacey Abrams", img: "/book8.jpg" }
             ].map((book, i) => (
               <div key={i} className="group">
                 <div className="aspect-[3/4] rounded-xl overflow-hidden bg-slate-100 mb-2 shadow-sm group-hover:shadow-md transition-all max-w-[160px] mx-auto">
